@@ -1,0 +1,23 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "kramer-vp440",
+	"name": "kramer-vp440",
+	"shortname": "vp440",
+	"description": "Control the Kramer VP-440 presentation switcher/scaler: input selection and freeze",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-kramer-vp440.git",
+	"bugs": "https://github.com/bitfocus/companion-module-kramer-vp440/issues",
+	"maintainers": [{ "name": "Alistair Grew" }],
+	"runtime": {
+		"type": "node22",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../dist/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "Kramer",
+	"products": ["VP-440"],
+	"keywords": ["switcher", "scaler", "protocol 3000", "freeze"]
+}
